@@ -1,0 +1,106 @@
+{
+  "users": [
+    {
+      "id": "Y-k46_OR8FNWa_UqUC4dp",
+      "username": "onkhay",
+      "password": "$2a$10$Ce3XV29E6zMCLbXRsxWkmuhSflAySLMgc4GAuPw3pKjttZxtp4Sni",
+      "createdAt": 1770919411152
+    },
+    {
+      "id": "o3SjEK4pZnSTJptWyOYKi",
+      "username": "onkhay2",
+      "password": "$2a$10$Z8FBqSSsC0HtvfW/stdZK.Ij6FjDLlxW/CM5Dffk7oj8MnWOAuf92",
+      "createdAt": 1770920062503
+    }
+  ],
+  "messages": [
+    {
+      "id": "0NTLGZW2rouOl3ObgLXDj",
+      "from": "o3SjEK4pZnSTJptWyOYKi",
+      "to": "Y-k46_OR8FNWa_UqUC4dp",
+      "content": "hi",
+      "createdAt": 1770920070930,
+      "read": true
+    },
+    {
+      "id": "xyPvyVeTo5F7iPLjTFGiB",
+      "from": "Y-k46_OR8FNWa_UqUC4dp",
+      "to": "o3SjEK4pZnSTJptWyOYKi",
+      "content": "lee",
+      "createdAt": 1770920085272,
+      "read": true
+    },
+    {
+      "id": "v_te8nSOHy032wYGA9gDo",
+      "from": "o3SjEK4pZnSTJptWyOYKi",
+      "to": "Y-k46_OR8FNWa_UqUC4dp",
+      "content": "lee lar",
+      "createdAt": 1770920093612,
+      "read": true
+    },
+    {
+      "id": "PbqrcpaPuuUiI1HZ4XMmF",
+      "from": "Y-k46_OR8FNWa_UqUC4dp",
+      "to": "o3SjEK4pZnSTJptWyOYKi",
+      "content": "lee",
+      "createdAt": 1770920108823,
+      "read": true
+    },
+    {
+      "id": "TPb6y9K2dJxfW8rxaDCCm",
+      "from": "o3SjEK4pZnSTJptWyOYKi",
+      "to": "Y-k46_OR8FNWa_UqUC4dp",
+      "content": "lee",
+      "createdAt": 1770920116597,
+      "read": true
+    },
+    {
+      "id": "0nxBznUySBlizaiigWNSe",
+      "from": "o3SjEK4pZnSTJptWyOYKi",
+      "to": "Y-k46_OR8FNWa_UqUC4dp",
+      "content": "lee",
+      "createdAt": 1770920524862,
+      "read": true
+    },
+    {
+      "id": "tZK6cNM52fXO_zFEnuzx6",
+      "from": "Y-k46_OR8FNWa_UqUC4dp",
+      "to": "o3SjEK4pZnSTJptWyOYKi",
+      "content": "lee lar",
+      "createdAt": 1770920533703,
+      "read": true
+    },
+    {
+      "id": "z9U9F0bEXj8ZQq-EaAHHD",
+      "from": "o3SjEK4pZnSTJptWyOYKi",
+      "to": "Y-k46_OR8FNWa_UqUC4dp",
+      "content": "hi",
+      "read": true,
+      "createdAt": 1770921272427
+    },
+    {
+      "id": "pM4VpgxtrRsucGeGGkxr9",
+      "from": "o3SjEK4pZnSTJptWyOYKi",
+      "to": "Y-k46_OR8FNWa_UqUC4dp",
+      "content": "hi",
+      "read": true,
+      "createdAt": 1770921288504
+    },
+    {
+      "id": "nW1o82s8l7-gEapTcc7rd",
+      "from": "Y-k46_OR8FNWa_UqUC4dp",
+      "to": "o3SjEK4pZnSTJptWyOYKi",
+      "content": "55",
+      "read": true,
+      "createdAt": 1770921311144
+    },
+    {
+      "id": "29TXSIoPVcJ9RsTwBhInA",
+      "from": "o3SjEK4pZnSTJptWyOYKi",
+      "to": "Y-k46_OR8FNWa_UqUC4dp",
+      "content": "lee",
+      "read": true,
+      "createdAt": 1770921318201
+    }
+  ]
+}
